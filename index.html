@@ -1,0 +1,60 @@
+#<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Holiday Blessings</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+    }
+
+    .message {
+      text-align: center;
+      color: white;
+      font-size: 26px;
+      padding: 25px;
+      border-radius: 20px;
+      background: rgba(255, 0, 100, 0.3);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+      animation: fadeIn 3s ease-in-out, glow 2s infinite alternate;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 10px pink; }
+      to { box-shadow: 0 0 25px white; }
+    }
+
+    .emoji {
+      font-size: 40px;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+  </style>
+</head>
+<body>
+  <div class="message">
+    <div class="emoji">✨🙏❤️🎶</div>
+    <p>Dear Worship Team Family,</p>
+    <p>🌟 Wishing you joyful holidays filled with peace, love, and music. 🎄🎶</p>
+    <p>💖 Please take care of yourselves, keep each other in prayer, and remember we are one family in Christ. 🙏🤗</p>
+    <p>🎁 May God bless you richly this season and always. ✨</p>
+    <div class="emoji">❤️🎄🙏✨</div>
+  </div>
+</body>
+</html>
+ worship-team
